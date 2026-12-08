@@ -1,18 +1,3 @@
-# GitHub: ready to paste (v1, 2026-12-08)
-
-## Profile fields
-
-Name: Rakib Hasan. Company: `@leangine`. Location: Bangladesh. Website: `https://meetrakib.com`. Keep LinkedIn and X links.
-
-Bio:
-
-```
-AI product engineer & fractional CTO. I build software products from idea to production and stay to own them. Founder of Leangine.
-```
-
-## Profile README (repo meetrakib/meetrakib, file README.md)
-
-```
 # Rakib Hasan
 
 AI product engineer and fractional CTO. I build software products from idea to production, fix the ones that got stuck, and stay to own them.
@@ -33,4 +18,3 @@ Python, Django, FastAPI, TypeScript, React, Next.js, Node.js, Flutter, PostgreSQ
 ### Work with me
 
 [meetrakib.com](https://meetrakib.com) | [Book a call](https://meetrakib.com/meet/) | [LinkedIn](https://www.linkedin.com/in/meetrakib/)
-```

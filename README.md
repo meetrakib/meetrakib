@@ -1,30 +1,36 @@
-<!--
-**meetrakib/meetrakib** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# GitHub: ready to paste (v1, 2026-12-08)
 
-Here are some ideas to get you started:
+## Profile fields
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-# 👋 Hi, I’m Rakib Hasan
+Name: Rakib Hasan. Company: `@leangine`. Location: Bangladesh. Website: `https://meetrakib.com`. Keep LinkedIn and X links.
 
-Senior Software Engineer / Tech Lead with 6+ years of experience building
-scalable backend-first systems for startups and public-sector projects.
+Bio:
 
-## 🔧 Tech / Stack
-Python • Django • FastAPI • JavaScript • TypeScript • React • Next.js • Node.js • PostgreSQL • AWS • Docker • CI/CD • LLMs • Vector DBs • Flutter • Automation tools (Zapier, n8n, Make)  
-Architecture: Monolith, Modular Monolith, Microservices, Serverless
+```
+AI product engineer & fractional CTO. I build software products from idea to production and stay to own them. Founder of Leangine.
+```
 
-I enjoy working with founders and teams to turn complex ideas into reliable
-production systems.
+## Profile README (repo meetrakib/meetrakib, file README.md)
 
-Whether you’re building a new product, scaling or fixing messy code — I can help.
+```
+# Rakib Hasan
 
-🌐 Learn more → [meetrakib.com](https://meetrakib.com)
+AI product engineer and fractional CTO. I build software products from idea to production, fix the ones that got stuck, and stay to own them.
 
+### Selected work
+
+- **BlackMango** (2026): AI chatbot platform for Dutch training companies, from scope to production.
+- **Reinforcer.ai and TeamHuman.ai**: AI products for a Dutch company serving European enterprises.
+- **WeRepresent**: founding engineer and architect of a US civic platform.
+- **RestSpace**: Head of Engineering at a US marketplace. Cut the cloud bill from $1,500 to $600 a month.
+
+Most client code is private. Case studies: [meetrakib.com/work](https://meetrakib.com/work/)
+
+### Stack
+
+Python, Django, FastAPI, TypeScript, React, Next.js, Node.js, Flutter, PostgreSQL, AWS, Docker, LLM and RAG systems
+
+### Work with me
+
+[meetrakib.com](https://meetrakib.com) | [Book a call](https://meetrakib.com/meet/) | [LinkedIn](https://www.linkedin.com/in/meetrakib/)
+```
